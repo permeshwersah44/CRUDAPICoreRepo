@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Permeshwer\\permesh\\WebAPIEmp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8D45C2E9-3A81-ECBE-E24D-FBCA7B5D7D71}|WebAPIEmp\\WebAPIEmp.csproj|d:\\permeshwer\\permesh\\webapiemp\\webapiemp\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D45C2E9-3A81-ECBE-E24D-FBCA7B5D7D71}|WebAPIEmp\\WebAPIEmp.csproj|solutionrelative:webapiemp\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D45C2E9-3A81-ECBE-E24D-FBCA7B5D7D71}|WebAPIEmp\\WebAPIEmp.csproj|d:\\permeshwer\\permesh\\webapiemp\\webapiemp\\repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D45C2E9-3A81-ECBE-E24D-FBCA7B5D7D71}|WebAPIEmp\\WebAPIEmp.csproj|solutionrelative:webapiemp\\repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D45C2E9-3A81-ECBE-E24D-FBCA7B5D7D71}|WebAPIEmp\\WebAPIEmp.csproj|d:\\permeshwer\\permesh\\webapiemp\\webapiemp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D45C2E9-3A81-ECBE-E24D-FBCA7B5D7D71}|WebAPIEmp\\WebAPIEmp.csproj|solutionrelative:webapiemp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D45C2E9-3A81-ECBE-E24D-FBCA7B5D7D71}|WebAPIEmp\\WebAPIEmp.csproj|d:\\permeshwer\\permesh\\webapiemp\\webapiemp\\repository\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D45C2E9-3A81-ECBE-E24D-FBCA7B5D7D71}|WebAPIEmp\\WebAPIEmp.csproj|solutionrelative:webapiemp\\repository\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D45C2E9-3A81-ECBE-E24D-FBCA7B5D7D71}|WebAPIEmp\\WebAPIEmp.csproj|d:\\permeshwer\\permesh\\webapiemp\\webapiemp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8D45C2E9-3A81-ECBE-E24D-FBCA7B5D7D71}|WebAPIEmp\\WebAPIEmp.csproj|solutionrelative:webapiemp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D45C2E9-3A81-ECBE-E24D-FBCA7B5D7D71}|WebAPIEmp\\WebAPIEmp.csproj|d:\\permeshwer\\permesh\\webapiemp\\webapiemp\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D45C2E9-3A81-ECBE-E24D-FBCA7B5D7D71}|WebAPIEmp\\WebAPIEmp.csproj|solutionrelative:webapiemp\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8D45C2E9-3A81-ECBE-E24D-FBCA7B5D7D71}|WebAPIEmp\\WebAPIEmp.csproj|d:\\permeshwer\\permesh\\webapiemp\\webapiemp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8D45C2E9-3A81-ECBE-E24D-FBCA7B5D7D71}|WebAPIEmp\\WebAPIEmp.csproj|solutionrelative:webapiemp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\Permeshwer\\permesh\\WebAPIEmp\\WebAPIEmp\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "WebAPIEmp\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\Permeshwer\\permesh\\WebAPIEmp\\WebAPIEmp\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "WebAPIEmp\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAkwC4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T13:43:39.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Permeshwer\\permesh\\WebAPIEmp\\WebAPIEmp\\Program.cs",
+              "RelativeDocumentMoniker": "WebAPIEmp\\Program.cs",
+              "ToolTip": "D:\\Permeshwer\\permesh\\WebAPIEmp\\WebAPIEmp\\Program.cs",
+              "RelativeToolTip": "WebAPIEmp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T13:38:55.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "D:\\Permeshwer\\permesh\\WebAPIEmp\\WebAPIEmp\\Repository\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "WebAPIEmp\\Repository\\EmployeeRepository.cs",
+              "ToolTip": "D:\\Permeshwer\\permesh\\WebAPIEmp\\WebAPIEmp\\Repository\\EmployeeRepository.cs",
+              "RelativeToolTip": "WebAPIEmp\\Repository\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T13:05:57.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Permeshwer\\permesh\\WebAPIEmp\\WebAPIEmp\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "WebAPIEmp\\Models\\Employee.cs",
+              "ToolTip": "D:\\Permeshwer\\permesh\\WebAPIEmp\\WebAPIEmp\\Models\\Employee.cs",
+              "RelativeToolTip": "WebAPIEmp\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:17:39.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "D:\\Permeshwer\\permesh\\WebAPIEmp\\WebAPIEmp\\Repository\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "WebAPIEmp\\Repository\\IEmployeeRepository.cs",
+              "ToolTip": "D:\\Permeshwer\\permesh\\WebAPIEmp\\WebAPIEmp\\Repository\\IEmployeeRepository.cs",
+              "RelativeToolTip": "WebAPIEmp\\Repository\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:09:13.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Permeshwer\\permesh\\WebAPIEmp\\WebAPIEmp\\appsettings.json",
+              "RelativeDocumentMoniker": "WebAPIEmp\\appsettings.json",
+              "ToolTip": "D:\\Permeshwer\\permesh\\WebAPIEmp\\WebAPIEmp\\appsettings.json",
+              "RelativeToolTip": "WebAPIEmp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-08T11:35:05.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Permeshwer\\permesh\\WebAPIEmp\\WebAPIEmp\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WebAPIEmp\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Permeshwer\\permesh\\WebAPIEmp\\WebAPIEmp\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WebAPIEmp\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-08T13:41:30.815Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

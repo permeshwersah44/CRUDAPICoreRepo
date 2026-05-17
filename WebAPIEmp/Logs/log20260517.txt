@@ -1,0 +1,44 @@
+2026-05-17 14:29:18.878 +05:30 [INF] Now listening on: https://localhost:7155
+2026-05-17 14:29:18.917 +05:30 [INF] Now listening on: http://localhost:5296
+2026-05-17 14:29:19.000 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-17 14:29:19.003 +05:30 [INF] Hosting environment: Development
+2026-05-17 14:29:19.005 +05:30 [INF] Content root path: D:\Permeshwer\permesh\WebAPIEmp\WebAPIEmp
+2026-05-17 14:29:20.269 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7155/ - null null
+2026-05-17 14:29:20.505 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7155/ - 404 null null 249.8144ms
+2026-05-17 14:29:20.512 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7155/, Response status code: 404
+2026-05-17 14:29:29.111 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7155/api/Employee - null null
+2026-05-17 14:29:29.227 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.AspNetCore.Routing.Matching.AmbiguousMatchException: The request matched multiple endpoints. Matches: 
+
+WebAPIEmp.Controllers.EmployeeController.GetUser (WebAPIEmp)
+WebAPIEmp.Controllers.EmployeeController.Get (WebAPIEmp)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ReportAmbiguity(Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.ProcessFinalCandidates(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DefaultEndpointSelector.Select(HttpContext httpContext, Span`1 candidateState)
+   at Microsoft.AspNetCore.Routing.Matching.DfaMatcher.MatchAsync(HttpContext httpContext)
+   at Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware.Invoke(HttpContext httpContext)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-05-17 14:29:29.355 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7155/api/Employee - 500 null text/html; charset=utf-8 244.2838ms
+2026-05-17 14:29:29.359 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7155/_vs/browserLink - null null
+2026-05-17 14:29:29.362 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7155/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-17 14:29:29.375 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7155/_framework/aspnetcore-browser-refresh.js - 200 14923 application/javascript; charset=utf-8 13.1639ms
+2026-05-17 14:29:29.440 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7155/_vs/browserLink - 200 null text/javascript; charset=UTF-8 81.3116ms
+2026-05-17 14:29:29.465 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7155/favicon.ico - null null
+2026-05-17 14:29:29.471 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7155/favicon.ico - 404 0 null 5.5555ms
+2026-05-17 14:29:29.473 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7155/favicon.ico, Response status code: 404
+2026-05-17 14:49:32.537 +05:30 [INF] Now listening on: https://localhost:7155
+2026-05-17 14:49:32.565 +05:30 [INF] Now listening on: http://localhost:5296
+2026-05-17 14:49:32.601 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-17 14:49:32.604 +05:30 [INF] Hosting environment: Development
+2026-05-17 14:49:32.605 +05:30 [INF] Content root path: D:\Permeshwer\permesh\WebAPIEmp\WebAPIEmp
+2026-05-17 14:49:33.271 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7155/ - null null
+2026-05-17 14:49:33.426 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7155/ - 404 null null 166.0329ms
+2026-05-17 14:49:33.433 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7155/, Response status code: 404
+2026-05-17 14:49:37.292 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7155/api/Employee - null null
+2026-05-17 14:49:37.305 +05:30 [INF] Executing endpoint 'WebAPIEmp.Controllers.EmployeeController.Get (WebAPIEmp)'
+2026-05-17 14:49:37.395 +05:30 [INF] Route matched with {action = "Get", controller = "Employee"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Get() on controller WebAPIEmp.Controllers.EmployeeController (WebAPIEmp).
+2026-05-17 14:49:37.402 +05:30 [INF] Fetching all employees
+2026-05-17 14:49:39.226 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[WebAPIEmp.Models.Employee, WebAPIEmp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-05-17 14:49:39.253 +05:30 [INF] Executed action WebAPIEmp.Controllers.EmployeeController.Get (WebAPIEmp) in 1852.5015ms
+2026-05-17 14:49:39.256 +05:30 [INF] Executed endpoint 'WebAPIEmp.Controllers.EmployeeController.Get (WebAPIEmp)'
+2026-05-17 14:49:39.258 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7155/api/Employee - 200 null application/json; charset=utf-8 1965.6723ms
